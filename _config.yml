@@ -1,0 +1,6 @@
+title: "How to Learn System Design: A Complete 2027 Roadmap"
+description: "How to learn system design: a free 2027 roadmap covering networking, databases, caching, queues, sharding, distributed systems, case studies, classic papers and system design interview prep, with best-pick books, courses and practice problems."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
